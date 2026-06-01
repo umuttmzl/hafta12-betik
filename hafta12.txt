@@ -1,0 +1,30 @@
+<html>
+<body>
+<h1>Günün Tarihi</h1>
+<p id="gununTarihi"></p>
+
+<script type="text/javascript">
+  
+    document.getElementById("gununTarihi").innerHTML = Date();
+    
+    
+
+
+function isimGoster()
+{
+       var isim="umut";
+    alert(isim);
+}
+alert(isim); 
+if( 15 > 10) {
+    var sayi = 17;
+}
+alert(sayi);
+
+
+s
+</script>
+
+</body>
+</html>
+
